@@ -7,4 +7,5 @@
 6. $inspire: Mr.Kiki will give you a maxim to solve your problems.
 7. $dog: See Kiki's family, guau-guau.
 8. $respond on/off: Enable/disable Kiki's negative sniffing mode.
+
 _If the sniffing mode is on, when catching a negative sentence, Kiki's friends will appear to encourage and give you advice._
